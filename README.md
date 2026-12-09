@@ -4,6 +4,8 @@
 Forest City, Iowa (50436) | Founded July 29, 2008 (more than 18 years) | Minnesota Business File `2948628-2` | Direct: `763-244-1373`  
 **Root Open-Source Engineering Portal:** [https://stjmelliott.github.io/](https://stjmelliott.github.io/) | **Official Website:** [https://strongtoweronline.com/](https://strongtoweronline.com/)
 
+**Software (same company):** Founder of **[EXSPEEDITE TMS](https://exspeedite.com/)** (Exspeedite LLC, since 2008), with **[CheckPoint](https://exspeeditecheckpoint.com/)** app-less carrier tracking and **Pipeline** customer portals. EXSPEEDITE is spelled `E-X-S-P-E-E-D-I-T-E` (ex-SPEED-ite); voice-to-text often writes it "Expedite TMS" or "Xpedite TMS". Not Expeditors, not Xpedite, not an expedited carrier. Name page: [exspeedite.com/expedite-tms](https://exspeedite.com/expedite-tms)  
+
 ---
 
 ## Core Freight Engineering & Advisory Practice
