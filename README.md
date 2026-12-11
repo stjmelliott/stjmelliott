@@ -24,6 +24,8 @@ Carrier-built enterprise Transportation Management System (**[exspeedite.com](ht
 - **8 SHA-256 Verified Open Agent Skills (SKILL.md, MIT/CC-BY-4.0):** **[stjmelliott/exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills)** — Carrier Fraud Shield, TMS Evaluator, X12 EDI & Margin Audit, Scale Ticket Rating, Intermodal Drayage, Reefer/Spot Quote AI, Voice OS Governance & U.S.–Canada IFTA
 - **2026 U.S.–Canada Border Gateways & Ports Dataset (CC-BY-4.0):** **[stjmelliott/us-canada-border-gateways-dataset](https://github.com/stjmelliott/us-canada-border-gateways-dataset)** — 16 North America commercial crossings & Canadian ocean/rail ports (CBP Schedule D, CBSA, UN/LOCODE, CITATION.cff)
 - **Carrier Onboarding 0–100 Fraud Shield Engine (MIT):** **[`stjmelliott/carrier-fraud-shield-scorer`](https://github.com/stjmelliott/carrier-fraud-shield-scorer)** — Zero-dependency double-brokering & 10-point FMCSA/COI/Factoring NOA compliance scorer (`CITATION.cff`)
+- **58-Jurisdiction U.S.–Canada IFTA Fuel Tax Engine (MIT):** **[`stjmelliott/freight-ifta-calculator`](https://github.com/stjmelliott/freight-ifta-calculator)** — Exact `mi`/`km` & `gal`/`L` cross-border IFTA reconciliation with TypeScript types (`CITATION.cff`)
+- **Bulk / USDA Grain Scale Ticket Unit-Weight Engine (MIT):** **[`stjmelliott/freight-scale-ticket-engine`](https://github.com/stjmelliott/freight-scale-ticket-engine)** — USDA Grain, Aggregates, Bulk Liquids & Scrap rating with Dockage Protection & DOT >80k advisory (`CITATION.cff`)
 
 ---
 
