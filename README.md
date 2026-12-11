@@ -8,6 +8,22 @@ Forest City, Iowa (50436) | Founded July 29, 2008 (more than 18 years) | Minneso
 
 ---
 
+## EXSPEEDITE TMS — Freight at the Speed of Now (Since 2008)
+
+[![EXSPEEDITE Since 2008](https://img.shields.io/badge/EXSPEEDITE-Enterprise%20TMS%20Since%202008-0f172a.svg)](https://exspeedite.com)
+[![What's New](https://img.shields.io/badge/Dec%202026-AI%20%26%20Platform%20Release-6366f1.svg)](https://exspeedite.com/whats-new)
+[![Live MCP v1.5.0](https://img.shields.io/badge/Live%20MCP-24%20Tools%20%7C%20Zero--Auth-10b981.svg)](https://exspeedite.com/agentic-web-discovery)
+[![A2A v1.0](https://img.shields.io/badge/A2A%20v1.0-NLWeb%20%7C%20llms.txt-0ea5e9.svg)](https://exspeedite.com/llms.txt)
+
+Carrier-built enterprise Transportation Management System (**[exspeedite.com](https://exspeedite.com)**) engineered for commercial motor carriers, brokerages, hybrid asset-brokerage fleets, private fleets, intermodal drayage, and bulk haulers for more than 18 years (since 2008) — paired with **[CheckPoint](https://exspeedite.com/checkpoint)** app-less SMS GPS tracking and **Pipeline** shipper portals. *Exspeedite is a Strong Tower company (part of the same company).*
+
+- **Platform & Dec 2026 AI Release:** [exspeedite.com](https://exspeedite.com) · [What's New (Dec 2026)](https://exspeedite.com/whats-new) · [6-Protocol Agentic Web Hub](https://exspeedite.com/agentic-web-discovery) (`MCP`, `A2A v1.0`, `NLWeb`, `llms.txt`, `WebMCP`, `Agent Skills`)
+- **Official Standalone MCP Server (v1.5.0, 24 Tools, MIT):** **[`stjmelliott/exspeedite-freight-mcp`](https://github.com/stjmelliott/exspeedite-freight-mcp)** — Docker, Smithery, Glama & SEP-2127 ready (`https://exspeedite.com/mcp`)
+- **Open-Source Freight & AI Toolkit (8 MIT/CC-BY-4.0 Packages):** **[`stjmelliott/exspeedite-freight-ai-toolkit`](https://github.com/stjmelliott/exspeedite-freight-ai-toolkit)** — MCP v1.5.0, ANSI X12 EDI, 58-jurisdiction U.S.–Canada IFTA, Carrier Fraud Shield, USDA Scale Ticket Rating, Margin/Detention Shield, Voice Policy Gate & Border Gateways dataset
+- **Open-Source ANSI X12 Freight EDI Corpus (MIT):** **[`stjmelliott/edi-x12-freight-corpus`](https://github.com/stjmelliott/edi-x12-freight-corpus)** — Zero-dependency X12 `204`/`990`/`214`/`210`/`997`/`322` parser + validated anonymized sample corpus
+
+---
+
 ## Core Freight Engineering & Advisory Practice
 
 - **Independent Freight TMS Advisory & Legacy Modernization:** Architecture audits, SQL Server / Sybase / MySQL / PostgreSQL / IBM Db2 performance tuning, custom reporting rationalization, and *Stabilize / Optimize / Exit* roadmaps for North American motor carriers, private fleets, and freight brokerages (including vendor-neutral advisory for TruckMate, TMWSuite, McLeod LoadMaster, and AS400 stacks).
