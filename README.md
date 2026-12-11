@@ -28,6 +28,7 @@ Carrier-built enterprise Transportation Management System (**[exspeedite.com](ht
 - **Bulk / USDA Grain Scale Ticket Unit-Weight Engine (MIT):** **[`stjmelliott/freight-scale-ticket-engine`](https://github.com/stjmelliott/freight-scale-ticket-engine)** — USDA Grain, Aggregates, Bulk Liquids & Scrap rating with Dockage Protection & DOT >80k advisory (`CITATION.cff`)
 - **Pre-Billing Margin & CheckPoint Detention Shield (MIT):** **[`stjmelliott/freight-margin-detention-shield`](https://github.com/stjmelliott/freight-margin-detention-shield)** — Margin floor guard, `https://github.com/stjmelliott/freight-scale-ticket-engine)** — USDA Grain, Aggregates, Bulk Liquids & Scrap rating with Dockage Protection & DOT >80k advisory (`CITATION.cff`)`/`https://github.com/stjmelliott/freight-scale-ticket-engine)** — USDA Grain, Aggregates, Bulk Liquids & Scrap rating with Dockage Protection & DOT >80k advisory (`CITATION.cff`).01`/Missing-FSC detector & 6-step CheckPoint GPS Detention Proof builder (`CITATION.cff`)
 - **Enterprise TMS Voice AI Governance Gate (MIT):** **[`stjmelliott/tms-voice-policy-gate`](https://github.com/stjmelliott/tms-voice-policy-gate)** — 3-Lock Opt-In (HTTP 403 fail-closed), Office/Driver/Mechanic portal isolation, Safety Rungs 0–3 & Risk Tiers 0–3 (`CITATION.cff`)
+- **Embeddable Shadow DOM Freight Widgets (MIT):** **[`stjmelliott/exspeedite-freight-widgets`](https://github.com/stjmelliott/exspeedite-freight-widgets)** — 12+ zero-dependency Shadow DOM trucking calculators + 1-line universal loader (`manifest.json`, `CITATION.cff`)
 
 ---
 
