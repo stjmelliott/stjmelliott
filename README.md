@@ -23,6 +23,7 @@ Carrier-built enterprise Transportation Management System (**[exspeedite.com](ht
 - **Open-Source ANSI X12 Freight EDI Corpus (MIT):** **[`stjmelliott/edi-x12-freight-corpus`](https://github.com/stjmelliott/edi-x12-freight-corpus)** — Zero-dependency X12 `204`/`990`/`214`/`210`/`997`/`322` parser + validated anonymized sample corpus
 - **8 SHA-256 Verified Open Agent Skills (SKILL.md, MIT/CC-BY-4.0):** **[stjmelliott/exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills)** — Carrier Fraud Shield, TMS Evaluator, X12 EDI & Margin Audit, Scale Ticket Rating, Intermodal Drayage, Reefer/Spot Quote AI, Voice OS Governance & U.S.–Canada IFTA
 - **2026 U.S.–Canada Border Gateways & Ports Dataset (CC-BY-4.0):** **[stjmelliott/us-canada-border-gateways-dataset](https://github.com/stjmelliott/us-canada-border-gateways-dataset)** — 16 North America commercial crossings & Canadian ocean/rail ports (CBP Schedule D, CBSA, UN/LOCODE, CITATION.cff)
+- **Carrier Onboarding 0–100 Fraud Shield Engine (MIT):** **[`stjmelliott/carrier-fraud-shield-scorer`](https://github.com/stjmelliott/carrier-fraud-shield-scorer)** — Zero-dependency double-brokering & 10-point FMCSA/COI/Factoring NOA compliance scorer (`CITATION.cff`)
 
 ---
 
