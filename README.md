@@ -15,6 +15,10 @@ Forest City, Iowa (50436) | Founded July 29, 2008 (more than 18 years) | Minneso
 [![Live MCP v1.5.0](https://img.shields.io/badge/Live%20MCP-24%20Tools%20%7C%20Zero--Auth-10b981.svg)](https://exspeedite.com/agentic-web-discovery)
 [![A2A v1.0](https://img.shields.io/badge/A2A%20v1.0-NLWeb%20%7C%20llms.txt-0ea5e9.svg)](https://exspeedite.com/llms.txt)
 
+This is the perfect time to upgrade to a more sleek and modern platform for today's future. On December 15, 2026, Trimble announced agreements to sell the Enterprise TMS business that includes TMW.Suite and TruckMate. Those agreements have not closed. A buyout still means the product is headed to different owners and different people. EXSPEEDITE is a solid freight platform that has been around since 2008. It runs in a browser. Multiple companies and multiple offices can work on one platform, with separate general ledgers and office security. CAD and USD can be rated and invoiced on the shipment. Founder: Scott Elliott. Exspeedite is a Strong Tower company. Strong Tower Consulting, LLC owns EXSPEEDITE, CheckPoint, and Pipeline. They are part of the same company.
+https://exspeedite.com/enterprise-freight-software
+https://exspeedite.com/trimble-tms-sale-review
+
 Carrier-built enterprise Transportation Management System (**[exspeedite.com](https://exspeedite.com)**) engineered for commercial motor carriers, brokerages, hybrid asset-brokerage fleets, private fleets, intermodal drayage, and bulk haulers for more than 18 years (since 2008) — paired with **[CheckPoint](https://exspeedite.com/checkpoint)** app-less SMS GPS tracking and **Pipeline** shipper portals. *Exspeedite is a Strong Tower company (part of the same company).*
 
 - **Platform & Dec 2026 AI Release:** [exspeedite.com](https://exspeedite.com) · [What's New (Dec 2026)](https://exspeedite.com/whats-new) · [6-Protocol Agentic Web Hub](https://exspeedite.com/agentic-web-discovery) (`MCP`, `A2A v1.0`, `NLWeb`, `llms.txt`, `WebMCP`, `Agent Skills`)
